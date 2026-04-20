@@ -1,0 +1,81 @@
+warn: The se.py script is deprecated. It will be removed in future releases of  gem5.
+warn: Directory_Controller is deprecated. Use MESI_Two_Level_Directory_Controller instead
+warn: No dot file generated. Please install pydot to generate the dot file and pdf.
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (512 Mbytes)
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/mem/ruby/network/garnet/GarnetNetwork.cc:107: info: Garnet version 3.0
+system.remote_gdb: Listening for connections on port 7000
+src/mem/ruby/system/Sequencer.cc:707: warn: Replacement policy updates recently became the responsibility of SLICC state machines. Make sure to setMRU() near callbacks in .sm files!
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/power_state.cc:105: warn: PowerState: Already in the requested power state, request ignored
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+gem5.opt: src/mem/packet.hh:807: gem5::Addr gem5::Packet::getAddr() const: Assertion `flags.isSet(VALID_ADDR)' failed.
+Program aborted at tick 1196166000
+--- BEGIN LIBC BACKTRACE ---
+build/X86/gem5.opt(_ZN4gem515print_backtraceEv+0x30)[0x561c9a8c89e0]
+build/X86/gem5.opt(_ZN4gem512abortHandlerEi+0x4c)[0x561c9a8f9bec]
+/lib/x86_64-linux-gnu/libc.so.6(+0x45330)[0x7f276a6be330]
+/lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x11c)[0x7f276a717b2c]
+/lib/x86_64-linux-gnu/libc.so.6(gsignal+0x1e)[0x7f276a6be27e]
+/lib/x86_64-linux-gnu/libc.so.6(abort+0xdf)[0x7f276a6a18ff]
+/lib/x86_64-linux-gnu/libc.so.6(+0x2881b)[0x7f276a6a181b]
+/lib/x86_64-linux-gnu/libc.so.6(+0x3b517)[0x7f276a6b4517]
+build/X86/gem5.opt(+0x199fdd9)[0x561c9b676dd9]
+build/X86/gem5.opt(_ZN4gem54ruby8RubyPort15MemResponsePort13recvTimingReqEPNS_6PacketE+0x420)[0x561c9b67caa0]
+build/X86/gem5.opt(_ZN4gem511RequestPort13sendTimingReqEPNS_6PacketE+0x2e)[0x561c9aebe89e]
+build/X86/gem5.opt(_ZN4gem515TimingSimpleCPU9sendFetchERKSt10shared_ptrINS_9FaultBaseEERKS1_INS_7RequestEEPNS_13ThreadContextE+0x122)[0x561c9b1d0cf2]
+build/X86/gem5.opt(_ZN4gem56X86ISA3TLB15translateTimingERKSt10shared_ptrINS_7RequestEEPNS_13ThreadContextEPNS_7BaseMMU11TranslationENS9_4ModeE+0xba)[0x561c9b986eca]
+build/X86/gem5.opt(_ZN4gem515TimingSimpleCPU5fetchEv+0x301)[0x561c9b1d1a81]
+build/X86/gem5.opt(_ZN4gem515TimingSimpleCPU18completeDataAccessEPNS_6PacketE+0x47e)[0x561c9b1d20ce]
+build/X86/gem5.opt(_ZN4gem510EventQueue10serviceOneEv+0x155)[0x561c9a8e4e55]
+build/X86/gem5.opt(_ZN4gem59doSimLoopEPNS_10EventQueueE+0x70)[0x561c9a92ee90]
+build/X86/gem5.opt(_ZN4gem58simulateEm+0x25e)[0x561c9a92f62e]
+build/X86/gem5.opt(+0x246b452)[0x561c9c142452]
+build/X86/gem5.opt(+0xb5df9a)[0x561c9a834f9a]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(+0x1df4b8)[0x7f276b2e14b8]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(_PyObject_Call+0x5c)[0x7f276b28685c]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(_PyEval_EvalFrameDefault+0x8ec)[0x7f276b21bdec]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(PyEval_EvalCode+0x20f)[0x7f276b3a291f]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(+0x29c8b0)[0x7f276b39e8b0]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(+0x1dfadc)[0x7f276b2e1adc]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(PyObject_Vectorcall+0x5c)[0x7f276b284b2c]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(_PyEval_EvalFrameDefault+0x40ee)[0x7f276b21f5ee]
+build/X86/gem5.opt(+0xc2b409)[0x561c9a902409]
+build/X86/gem5.opt(main+0x218)[0x561c9a7b5108]
+/lib/x86_64-linux-gnu/libc.so.6(+0x2a1ca)[0x7f276a6a31ca]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x8b)[0x7f276a6a328b]
+--- END LIBC BACKTRACE ---
+For more info on how to address this issue, please visit https://www.gem5.org/documentation/general_docs/common-errors/ 
+
